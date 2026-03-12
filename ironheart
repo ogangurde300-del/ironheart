@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sci-Fi Tech</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vumpt1aqby");
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Sci-Fi Tech</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="technology.html">Technology</a>
+<a href="space.html">Space</a>
+<a href="ai.html">AI</a>
+<a href="gadgets.html">Gadgets</a>
+<a href="concepts.html">Concepts</a>
+<a href="news.html">News</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<h1>Welcome to the Future</h1>
+<p>Exploring futuristic technology inspired by sci-fi worlds.</p>
+</section>
+
+<div class="container">
+
+<div class="card">
+<h2>Latest AI Breakthrough</h2>
+<p>Scientists are developing next generation AI capable of autonomous research.</p>
+</div>
+
+<div class="card">
+<h2>New Space Mission</h2>
+<p>Upcoming missions aim to build permanent bases on the moon.</p>
+</div>
+
+<div class="card">
+<h2>Future Gadgets</h2>
+<p>Holographic displays and neural interfaces may arrive sooner than expected.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Sci-Fi Tech | Built by Om Gangurde</p>
+</footer>
+
+</body>
+</html>
